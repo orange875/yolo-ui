@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===== 虚拟环境 =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== PyInstaller 构建产物 =====
+yolo-ui/build/
+yolo-ui/dist/
+*.manifest
+*.spec.bak
+
+# ===== 本项目专用：CPU torch 本地副本（体积大，可重建）=====
+yolo-ui/.cputorch/
+
+# ===== YOLO 运行产物（可重新生成）=====
+yolo-ui/runs/
+yolo-ui/report/
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== 大型数据集（281MB，按需自行下载/准备，不入 git）=====
+mydata2/
+*.zip
+*.tar
+*.gz

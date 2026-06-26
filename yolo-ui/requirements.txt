@@ -1,0 +1,26 @@
+# yolo-ui - 依赖库清单
+# Python 版本: 3.10
+# 安装命令: pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 深度学习框架
+torch==2.0.1
+torchvision==0.15.2
+
+# YOLO目标检测
+ultralytics==8.3.185
+
+# 图像处理
+opencv-python==4.10.0.84
+numpy==1.24.3
+Pillow==10.0.0
+
+# GUI界面
+PyQt6==6.7.1
+PyQt6-Qt6==6.7.3
+PyQt6-sip==13.8.0
+
+# PDF报告生成（可选，用于导出报告）
+# reportlab==4.0.0
+
+# 大模型API（可选，用于在线解读；未配置时使用本地引擎）
+# openai==1.30.0

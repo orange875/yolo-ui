@@ -1,0 +1,11 @@
+# 数据集配置文件 (YOLO格式)
+# 数据集来源: 苹果检测数据集 mydata2，共800张图像（600训练+150测试+50额外标注）
+# 类别: 单类别苹果检测
+path: D:/trae/人工智能作业/mydata2  # 数据集根目录
+train: images/train  # 训练集图像相对路径
+val: images/test     # 验证集图像相对路径（使用测试集作为验证集）
+test: images/test    # 测试集图像相对路径
+
+# 类别名称
+names:
+  0: apple  # 苹果
